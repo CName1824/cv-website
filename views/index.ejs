@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>
+        <%= data.name %> - CV
+    </title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="cv-container">
+        <!-- Cột trái -->
+        <aside class="sidebar">
+            <div class="avatar">
+                <span>
+                    <%= data.name.charAt(0) %>
+                </span>
+            </div>
+            <h2>
+                <%= data.name %>
+            </h2>
+            <p class="job-title">
+                <%= data.title %>
+            </p>
+
+            <div class="skills">
+                <% data.skills.forEach(skill=> { %>
+                    <span class="skill-tag">
+                        <%= skill %>
+                    </span>
+                    <% }) %>
+            </div>
+        </aside>
+
+        <!-- Cột phải -->
+        <main class="main-content">
+            <header>
+                <h1>
+                    <%= data.name %>
+                </h1>
+                <h3>
+                    <%= data.title %>
+                </h3>
+                <p><i class="fa-solid fa-envelope"></i>
+                    <%= data.contact.email %>
+                </p>
+                <p><i class="fa-solid fa-phone"></i>
+                    <%= data.contact.phone %>
+                </p>
+                <p><i class="fa-solid fa-location-dot"></i> Huế, Việt Nam</p>
+            </header>
+
+            <section>
+                <h2>📌 Kinh nghiệm</h2>
+                <% data.experience.forEach(exp=> { %>
+                    <div class="experience-item">
+                        <h3>
+                            <%= exp.company %> - <%= exp.role %>
+                        </h3>
+                        <span class="time">
+                            <%= exp.time %>
+                        </span>
+                        <p>
+                            <%= exp.description %>
+                        </p>
+                    </div>
+                    <% }) %>
+            </section>
+
+            <section>
+                <h2>🎓 Học vấn</h2>
+                <% data.education.forEach(edu=> { %>
+                    <div>
+                        <h3>
+                            <%= edu.school %>
+                        </h3>
+                        <p>
+                            <%= edu.degree %> (<%= edu.year %>)
+                        </p>
+                    </div>
+                    <% }) %>
+            </section>
+
+            <section>
+                <h2>💡 Kỹ năng</h2>
+                <ul>
+                    <% data.skills.forEach(skill=> { %>
+                        <li>
+                            <%= skill %>
+                        </li>
+                        <% }) %>
+                </ul>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>

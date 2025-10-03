@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f9fc;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.cv-container {
+    display: flex;
+    max-width: 1000px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Sidebar trái */
+.sidebar {
+    width: 30%;
+    background: #374785;
+    /* 🎨 màu khác với CV bạn đưa */
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    background: #f76c6c;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.job-title {
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.skills {
+    margin-top: 20px;
+}
+
+.skill-tag {
+    display: inline-block;
+    background: #24305e;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin: 5px;
+    font-size: 12px;
+}
+
+/* Nội dung phải */
+.main-content {
+    width: 70%;
+    padding: 30px;
+}
+
+.main-content header h1 {
+    margin: 0;
+    color: #24305e;
+}
+
+.main-content header h3 {
+    margin-top: 5px;
+    color: #f76c6c;
+}
+
+section {
+    margin-top: 20px;
+}
+
+section h2 {
+    border-bottom: 2px solid #f76c6c;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    color: #374785;
+}
+
+.experience-item {
+    margin-bottom: 15px;
+}
+
+.time {
+    font-size: 12px;
+    color: #999;
+}
